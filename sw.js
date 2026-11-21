@@ -4,7 +4,7 @@
 // Not: Oyunların kendileri burada saklanmaz; her oyun kendi adresinden açılır.
 // =============================================================
 
-const ONBELLEK = 'oyun-dukkani-v13';
+const ONBELLEK = 'oyun-dukkani-v14';
 const DOSYALAR = [
   './', 'index.html', 'style.css', 'oyunlar.js', 'dukkan.js',
   'manifest.webmanifest', 'ikonlar/ikon-192.png', 'ikonlar/ikon-512.png',

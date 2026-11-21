@@ -15,7 +15,7 @@
 
 const OYUNLAR = [
   {
-    repo: 'yol-gecen-hani', ad: 'Yol Geçen Hanı', tur: 'aksiyon', renk: '#1a3a6a', emoji: '🏎️', ikonSurum: 2,
+    repo: 'yol-gecen-hani', ad: 'Yol Geçen Hanı', tur: 'aksiyon', renk: '#1a3a6a', emoji: '🏎️', ikonSurum: 3,
     aciklama: 'Pisti birlikte kur, sonra yarış! Her turda bir yol, bir tuzak kap: viraj, spiral, atlama rampası, dalgalı yol… Yolunu pistin ucuna ekle, tuzağını rakiplerine kur, sonra arabanın arkasından yarış!',
     etiketler: ['🤖 Bot var', '🌐 Online 2–6', '🎤 Sesli', '🧊 3D'],
   },
