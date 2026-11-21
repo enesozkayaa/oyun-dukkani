@@ -15,6 +15,11 @@
 
 const OYUNLAR = [
   {
+    repo: 'oyuncak-rallisi', ad: 'Oyuncak Rallisi', tur: 'aksiyon', renk: '#1a3a6a', emoji: '🏎️',
+    aciklama: 'Pisti birlikte kur, sonra yarış! Her turda parça seç: cetvel köprü, rampa, dönen cetvel, mayın, yağ… Herkes aynı anda koyar, sonra oyuncak arabalarla o pistte yarışılır. Silgi ve bombayla yolu aç!',
+    etiketler: ['🤖 Bot var', '🌐 Online 2–6', '🎤 Sesli', '🧊 3D'],
+  },
+  {
     repo: 'saklan-kac', ad: 'SaklanKaç', tur: 'parti', renk: '#3a1a4a', emoji: '🧹',
     aciklama: 'Cadılı saklambaç! Bodrumlu, iki katlı, bahçeli büyücü evinde cadılar süpürgeyle uçar, tablodan avizeye her şeyin kılığına girip saklanır. Aşçılar büyülü domates ve gözcü iksiriyle arar, vurulan eşyalar fırlar. Sahte kopyalara dikkat!',
     etiketler: ['🌐 Sadece online 2–10', '🎤 Takım içi ses', '🙈 Saklambaç', '🧊 3D'],
