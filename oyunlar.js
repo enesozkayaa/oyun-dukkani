@@ -15,6 +15,11 @@
 
 const OYUNLAR = [
   {
+    repo: 'firarun', ad: 'FİRARUN', tur: 'aksiyon', renk: '#3a2210', emoji: '🏃',
+    aciklama: 'Firavun’un tuzaklarından firar et! Koşucular piramidin koridorunu koşup zıplayarak geçer; Firavun yukarıdaki galeriden düğmelere basar: dikenler, çöken zemin, yuvarlanan kaya, yükselen lav, Ra’nın ışını… Sona varan, Firavun’la asa düellosuna girer!',
+    etiketler: ['🤖 Bot var', '🌐 Online 2–10', '🎤 Sesli', '🧊 3D'],
+  },
+  {
     repo: 'yol-gecen-hani', ad: 'Yol Geçen Hanı', tur: 'aksiyon', renk: '#1a3a6a', emoji: '🏎️', ikonSurum: 3,
     aciklama: 'Pisti birlikte kur, sonra yarış! Her turda bir yol, bir tuzak kap: viraj, spiral, atlama rampası, dalgalı yol… Yolunu pistin ucuna ekle, tuzağını rakiplerine kur, sonra arabanın arkasından yarış!',
     etiketler: ['🤖 Bot var', '🌐 Online 2–6', '🎤 Sesli', '🧊 3D'],
