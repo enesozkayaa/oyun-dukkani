@@ -15,6 +15,11 @@
 
 const OYUNLAR = [
   {
+    repo: 'saplak', ad: 'Şaplak', tur: 'parti', renk: '#a8241a', emoji: '🖐️',
+    aciklama: 'Ofiste bilgisayarında çalış, para kazan… fırsat bulunca kalk, iş arkadaşının arkasına sessizce yaklaş ve ŞAAAP! Ama patron arkasını dönüp bakmasın! Şaplağı yiyen kimin vurduğunu tahmin eder.',
+    etiketler: ['🌐 Sadece online 3–6', '🎤 Sesli', '🕵️ Kim vurdu?', '🧊 3D'],
+  },
+  {
     repo: 'firarun', ad: 'FiraRun', tur: 'aksiyon', renk: '#3a2210', emoji: '🏃',
     aciklama: 'Firavun’un tuzaklarından firar et! Koşucular piramidin koridorunu koşup zıplayarak geçer; Firavun yukarıdaki galeriden düğmelere basar: dikenler, çöken zemin, yuvarlanan kaya, yükselen lav, Ra’nın ışını… Sona varan, Firavun’la asa düellosuna girer!',
     etiketler: ['🤖 Bot var', '🌐 Online 2–10', '🎤 Sesli', '🧊 3D'],
