@@ -15,6 +15,11 @@
 
 const OYUNLAR = [
   {
+    repo: 'alin-yazisi', ad: 'Alın Yazısı', tur: 'aksiyon', renk: '#1f4a38', emoji: '🏷️',
+    aciklama: 'Okulda herkesin alnında 4 haneli bir numara var. Rakibinin numarasını gör, ezberle, yaz… ve elensin! 3 yanlışta sen gidersin. Duvara yapışıp saklanmak yok; sis, flaş, tuzak, dürbün ve fotoğraf makinesiyle kurnazlık yap.',
+    etiketler: ['🤖 Bot var', '🌐 Online 2–10', '🎤 Sesli', '🧊 3D'],
+  },
+  {
     repo: 'saplak', ad: 'Şaplak', tur: 'parti', renk: '#a8241a', emoji: '🖐️',
     aciklama: 'Ofiste bilgisayarında çalış, para kazan… fırsat bulunca kalk, iş arkadaşının arkasına sessizce yaklaş ve ŞAAAP! Ama patron arkasını dönüp bakmasın! Şaplağı yiyen kimin vurduğunu tahmin eder.',
     etiketler: ['🌐 Sadece online 3–6', '🎤 Sesli', '🕵️ Kim vurdu?', '🧊 3D'],
