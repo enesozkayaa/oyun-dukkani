@@ -2,6 +2,7 @@
 // Oyun Dükkanı - OYUN LİSTESİ
 // Yeni oyun eklemek için SADECE bu listeye bir satır blok ekle.
 //   repo     : GitHub'daki depo adı (adres: enesozkayaa.github.io/<repo>/)
+//   tarih    : Yayına çıktığı gün 'YYYY-AA-GG' (sıralama için)
 //   ad       : Kartta görünen isim
 //   aciklama : Kısa Türkçe açıklama
 //   etiketler: Küçük rozetler (ör. '🤖 Bot var', '🌐 Online', '🎤 Sesli')
@@ -15,118 +16,118 @@
 
 const OYUNLAR = [
   {
-    repo: 'alin-yazisi', ad: 'Alın Yazısı', tur: 'aksiyon', renk: '#1f4a38', emoji: '🏷️',
+    repo: 'alin-yazisi', tarih: '2026-12-07', ad: 'Alın Yazısı', tur: 'aksiyon', renk: '#1f4a38', emoji: '🏷️',
     aciklama: 'Okulda herkesin alnında 4 haneli bir numara var. Rakibinin numarasını gör, ezberle, yaz… ve elensin! 3 yanlışta sen gidersin. Duvara yapışıp saklanmak yok; sis, flaş, tuzak, dürbün ve fotoğraf makinesiyle kurnazlık yap.',
     etiketler: ['🤖 Bot var', '🌐 Online 2–10', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'saplak', ad: 'Şaplak', tur: 'parti', renk: '#a8241a', emoji: '🖐️',
+    repo: 'saplak', tarih: '2026-11-27', ad: 'Şaplak', tur: 'parti', renk: '#a8241a', emoji: '🖐️',
     aciklama: 'Ofiste bilgisayarında çalış, para kazan… fırsat bulunca kalk, iş arkadaşının arkasına sessizce yaklaş ve ŞAAAP! Ama patron arkasını dönüp bakmasın! Şaplağı yiyen kimin vurduğunu tahmin eder.',
     etiketler: ['🌐 Sadece online 3–6', '🎤 Sesli', '🕵️ Kim vurdu?', '🧊 3D'],
   },
   {
-    repo: 'firarun', ad: 'FiraRun', tur: 'aksiyon', renk: '#3a2210', emoji: '🏃',
+    repo: 'firarun', tarih: '2026-11-22', ad: 'FiraRun', tur: 'aksiyon', renk: '#3a2210', emoji: '🏃',
     aciklama: 'Firavun’un tuzaklarından firar et! Koşucular piramidin koridorunu koşup zıplayarak geçer; Firavun yukarıdaki galeriden düğmelere basar: dikenler, çöken zemin, yuvarlanan kaya, yükselen lav, Ra’nın ışını… Sona varan, Firavun’la asa düellosuna girer!',
     etiketler: ['🤖 Bot var', '🌐 Online 2–10', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'yol-gecen-hani', ad: 'Yol Geçen Hanı', tur: 'aksiyon', renk: '#1a3a6a', emoji: '🏎️', ikonSurum: 3,
+    repo: 'yol-gecen-hani', tarih: '2026-11-21', ad: 'Yol Geçen Hanı', tur: 'aksiyon', renk: '#1a3a6a', emoji: '🏎️', ikonSurum: 3,
     aciklama: 'Pisti birlikte kur, sonra yarış! Her turda bir yol, bir tuzak kap: viraj, spiral, atlama rampası, dalgalı yol… Yolunu pistin ucuna ekle, tuzağını rakiplerine kur, sonra arabanın arkasından yarış!',
     etiketler: ['🤖 Bot var', '🌐 Online 2–6', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'saklan-kac', ad: 'SaklanKaç', tur: 'parti', renk: '#3a1a4a', emoji: '🧹',
+    repo: 'saklan-kac', tarih: '2026-11-18', ad: 'SaklanKaç', tur: 'parti', renk: '#3a1a4a', emoji: '🧹',
     aciklama: 'Cadılı saklambaç! Bodrumlu, iki katlı, bahçeli büyücü evinde cadılar süpürgeyle uçar, tablodan avizeye her şeyin kılığına girip saklanır. Aşçılar büyülü domates ve gözcü iksiriyle arar, vurulan eşyalar fırlar. Sahte kopyalara dikkat!',
     etiketler: ['🌐 Sadece online 2–10', '🎤 Takım içi ses', '🙈 Saklambaç', '🧊 3D'],
   },
   {
-    repo: 'zarena-savaslari', ad: 'Zarena Savaşları', tur: 'aksiyon', renk: '#7a2a14', emoji: '🎲',
+    repo: 'zarena-savaslari', tarih: '2026-11-18', ad: 'Zarena Savaşları', tur: 'aksiyon', renk: '#7a2a14', emoji: '🎲',
     aciklama: 'Zar at, en büyük atan ilk seçer: kılıç mı süpürge mi? Eşyalarını kuşan, kıyafeti olmayan donla dövüşür. Arenada son kalan ve en çok yere seren kazanır, alan daralır!',
     etiketler: ['🤖 Bot var', '🌐 Online 2–10', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'patlat-kaptan', ad: 'Patlat Kaptan!', tur: 'aksiyon', renk: '#1f6fb8', emoji: '💨', ikonSurum: 2,
+    repo: 'patlat-kaptan', tarih: '2026-11-15', ad: 'Patlat Kaptan!', tur: 'aksiyon', renk: '#1f6fb8', emoji: '💨', ikonSurum: 2,
     aciklama: 'Basılı tut, osur, prrrt! Teknenin kenarına tutun, osurarak itip havada dolana dolana yükselen nehirde zirveye tırman. Dönen kütüklerden ve taşlardan kaç, kenarda korkuluk yok!',
     etiketler: ['🌐 Sadece online 2–8', '🎤 Tekne içi ses', '🛶 Takım yarışı', '🧊 3D'],
   },
 
   {
-    repo: 'hayalet-dongusu', ad: 'Hayalet Döngüsü', tur: 'aksiyon', renk: '#2a2440', emoji: '👻',
+    repo: 'hayalet-dongusu', tarih: '2026-11-14', ad: 'Hayalet Döngüsü', tur: 'aksiyon', renk: '#2a2440', emoji: '👻',
     aciklama: 'Cüceler kale kuşatıyor. Her tur zaman geri sarılır, geçmiş hâlin hayalet olup sana yardım eder. Köprüyü indir, kapıyı aç, bayrağı kap; hayaletlerin yolunu kesersen paradoks!',
     etiketler: ['🌐 Online 2–8 · 🧙 tek başına', '🎤 Takım sesi', '🔁 Zaman döngüsü', '🧊 3D'],
   },
   {
-    repo: 'sahte-haydut', ad: 'Sahte Haydut', tur: 'parti', renk: '#3b2414', emoji: '🤠',
+    repo: 'sahte-haydut', tarih: '2026-11-13', ad: 'Sahte Haydut', tur: 'parti', renk: '#3b2414', emoji: '🤠',
     aciklama: 'Vahşi Batı kasabasında kalabalığa karış. Haydutlar kasabalı gibi gezip gizlice soygun yapar, şerifler gerçek oyuncuları bulup vurur.',
     etiketler: ['🌐 Sadece online 2–10', '🎤 Sesli + 📻 telsiz', '🕵️ Gizli rol', '🧊 3D'],
   },
   {
-    repo: 'kule-savaslari', ad: 'Kule Savaşları', tur: 'aksiyon', renk: '#1b2a44', emoji: '🏗️',
+    repo: 'kule-savaslari', tarih: '2026-11-12', ad: 'Kule Savaşları', tur: 'aksiyon', renk: '#1b2a44', emoji: '🏗️',
     aciklama: 'Fizikli kule dikme yarışı. Parçaları vinçle indir, kuleni devirmeden yükselt, rakiplerine buz ve rüzgâr gönder.',
     etiketler: ['🤖 Bot var', '🌐 Online 2–4', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'dur-be-patlama', ad: 'Dur Be Patlama!', tur: 'parti', renk: '#1a0f0a', emoji: '💣', ikonSurum: 2,
+    repo: 'dur-be-patlama', tarih: '2026-11-11', ad: 'Dur Be Patlama!', tur: 'parti', renk: '#1a0f0a', emoji: '💣', ikonSurum: 2,
     aciklama: 'Kulaktan kulağa bomba çözme. Sondaki oyuncu bombayı görür, diğerleri kılavuzu okur. Herkes sadece yanındakini duyar!',
     etiketler: ['🌐 Sadece online 2–4', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'robo-turnuva', ad: 'Robo Turnuva', tur: 'aksiyon', renk: '#04030c', emoji: '🤖',
+    repo: 'robo-turnuva', tarih: '2026-11-09', ad: 'Robo Turnuva', tur: 'aksiyon', renk: '#04030c', emoji: '🤖',
     aciklama: 'Uzayda robot mini oyunları: Görünmez Lazer, Karanlık Ev, Mayın Koridoru ve daha fazlası. Genel puan tablosu.',
     etiketler: ['🤖 Bot var', '🌐 Online', '🎮 10 mini oyun', '🧊 3D'],
   },
   {
-    repo: 'yalancinin-mumu', ad: 'Yalancının Mumu', tur: 'kart', renk: '#2a170c', emoji: '🕯️',
+    repo: 'yalancinin-mumu', tarih: '2026-11-05', ad: 'Yalancının Mumu', tur: 'kart', renk: '#2a170c', emoji: '🕯️',
     aciklama: 'Kovboy salonunda blöf kartları. Kartını kapalı at, yalan söyleyeni yakala. Yakalanan tabancayla şansını dener.',
     etiketler: ['🤖 Bot var', '🌐 Online 2–4', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'yalanci-zar', ad: 'Yalancı Zar', tur: 'kart', renk: '#2a170c', emoji: '🎲',
+    repo: 'yalanci-zar', tarih: '2026-11-07', ad: 'Yalancı Zar', tur: 'kart', renk: '#2a170c', emoji: '🎲',
     aciklama: 'Kupanın altındaki zarlarla blöf. "En az X tane Y" de, ya artır ya "Yalancı!" diye bağır. Kaybeden zehirli kadehten içer.',
     etiketler: ['🤖 Bot var', '🌐 Online 2–4', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'olumlu-yatzy', ad: 'Ölümlü Yatzy', tur: 'kart', renk: '#2a170c', emoji: '🎲',
+    repo: 'olumlu-yatzy', tarih: '2026-11-07', ad: 'Ölümlü Yatzy', tur: 'kart', renk: '#2a170c', emoji: '🎲',
     aciklama: 'Salonda herkes aynı anda zar atar, Yatzy kâğıdını doldurur. En yüksek puanı alan tabancayı kime doğrultacağını seçer.',
     etiketler: ['🤖 Bot var', '🌐 Online 2–4', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'papaz-kimde', ad: 'Papaz Kimde', tur: 'kart', renk: '#2a170c', emoji: '🃏',
+    repo: 'papaz-kimde', tarih: '2026-11-07', ad: 'Papaz Kimde', tur: 'kart', renk: '#2a170c', emoji: '🃏',
     aciklama: 'Klasik papaz kaçırma. Yanındakinden kart çek, çiftleri at. Papaz elinde kalan ceza puanı alır.',
     etiketler: ['🤖 Bot var', '🌐 Online 2–4', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'kaptirik', ad: 'Kaptirik', tur: 'kart', renk: '#0f3d2a', emoji: '🀄',
+    repo: 'kaptirik', tarih: '2026-11-03', ad: 'Kaptirik', tur: 'kart', renk: '#0f3d2a', emoji: '🀄',
     aciklama: '51 Okey. Perlerini diz, 51 ile aç, işle ve bitir. Tek başına ya da eşli oynanır.',
     etiketler: ['🤖 Bot var', '🌐 Online 4 kişi', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'kod-adi-cizim', ad: 'Kod Adı Çizim', tur: 'kelime', renk: '#2a170c', emoji: '✏️',
+    repo: 'kod-adi-cizim', tarih: '2026-11-07', ad: 'Kod Adı Çizim', tur: 'kelime', renk: '#2a170c', emoji: '✏️',
     aciklama: 'Kırmızı ve mavi takım. Kaptan ipucunu çizerek ya da yazarak verir, takım doğru kelimeleri bulur. Ölümcül kelimeye dikkat!',
     etiketler: ['🌐 Sadece online (en az 4)', '🎤 Sesli', '👥 Takımlı'],
   },
   {
-    repo: 'resim-avi', ad: 'Resim Avı', tur: 'parti', renk: '#1d1436', emoji: '🖼️',
+    repo: 'resim-avi', tarih: '2026-11-07', ad: 'Resim Avı', tur: 'parti', renk: '#1d1436', emoji: '🖼️',
     aciklama: 'Anlatıcı bir resim için bir söz söyler, herkes kendi kartından benzerini koyar. Doğru resmi bul, başkalarını kandır.',
     etiketler: ['🌐 Sadece online 3–8', '🎤 Sesli'],
   },
   {
-    repo: 'ters-ses', ad: 'Ters Ses', tur: 'parti', renk: '#1a1033', emoji: '🔄',
+    repo: 'ters-ses', tarih: '2026-11-01', ad: 'Ters Ses', tur: 'parti', renk: '#1a1033', emoji: '🔄',
     aciklama: 'Ünlünün adı tersten çalınır. Duyduğunu taklit et, kendi sesini tersten dinle ve kim olduğunu tahmin et.',
     etiketler: ['🌐 Sadece online 2–8', '🎙️ Mikrofonla'],
   },
   {
-    repo: 'hain-tayfa', ad: 'Hain Tayfa', tur: 'strateji', renk: '#0b2a3a', emoji: '🏴‍☠️',
+    repo: 'hain-tayfa', tarih: '2026-11-01', ad: 'Hain Tayfa', tur: 'strateji', renk: '#0b2a3a', emoji: '🏴‍☠️',
     aciklama: 'Korsanlar hazineye yol kazar, ama aralarında gizli hainler var. Yolu tamamla ya da gizlice boz.',
     etiketler: ['🌐 Online 2–6', '📱 Tek telefonda', '🕵️ Gizli rol', '🧊 3D'],
   },
   {
-    repo: 'lanetli-vazolar', ad: 'Lanetli Vazolar', tur: 'strateji', renk: '#050307', emoji: '🏺',
+    repo: 'lanetli-vazolar', tarih: '2026-11-01', ad: 'Lanetli Vazolar', tur: 'strateji', renk: '#050307', emoji: '🏺',
     aciklama: '30 vazo, gizli yılanlar, tek çekiç. Yılanlarını sakla, rakibinin vazolarını kır. Korku dolu bir mahzen.',
     etiketler: ['🌐 Online 2–4', '📱 Tek telefonda', '🧊 3D'],
   },
   {
-    repo: 'harf-avcilari', ad: 'Harf Avcıları', tur: 'kelime', renk: '#1e2235', emoji: '🔤',
+    repo: 'harf-avcilari', tarih: '2026-10-31', ad: 'Harf Avcıları', tur: 'kelime', renk: '#1e2235', emoji: '🔤',
     aciklama: 'Zar at, tahtada ilerle, harf topla ve kelime kur. Sözlükte olmayan kelimeye masa karar verir.',
     etiketler: ['🌐 Online 2–6', '📱 Tek telefonda', '🧊 3D'],
   },

@@ -25,6 +25,22 @@
   </header>
 
   <!-- Filtre düğmeleri: oyunlar.js'teki 'tur' ve etiketlere göre -->
+  <!-- Arama ve sıralama -->
+  <div class="arac-cubugu">
+    <label class="arama-kutu">
+      <span aria-hidden="true">🔍</span>
+      <input id="arama" type="search" placeholder="Oyun ara…" autocomplete="off" enterkeyhint="search" aria-label="Oyun ara">
+      <button id="aramaSil" type="button" aria-label="Aramayı temizle">✕</button>
+    </label>
+    <select id="siralama" aria-label="Sıralama">
+      <option value="yeni">🆕 En yeni</option>
+      <option value="eski">📅 En eski</option>
+      <option value="az">🔤 A → Z</option>
+      <option value="za">🔤 Z → A</option>
+    </select>
+  </div>
+  <p id="sayac" class="sayac"></p>
+
   <nav id="filtreler" aria-label="Filtre"></nav>
 
   <main id="vitrin"></main>

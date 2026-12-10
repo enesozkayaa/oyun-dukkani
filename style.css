@@ -74,3 +74,33 @@ h1 { margin: 0; font-size: clamp(26px, 6vw, 38px); letter-spacing: .5px; }
 .oyna:active { transform: translateY(2px); box-shadow: 0 2px 0 #b9851a; }
 
 footer { max-width: 1200px; margin: 24px auto 8px; opacity: .7; font-size: 14px; text-align: center; }
+
+/* ---- Arama + sıralama ---- */
+.arac-cubugu { display: flex; gap: 8px; max-width: 1200px; margin: 0 auto 10px; }
+.arama-kutu {
+  flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px;
+  padding: 0 6px 0 14px; border-radius: 14px; background: #ffffff14; border: 1px solid #ffffff2a;
+}
+.arama-kutu:focus-within { border-color: #ffd166; box-shadow: 0 0 0 3px color-mix(in srgb, #ffd166 30%, transparent); }
+#arama {
+  flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: 12px 0;
+  color: inherit; background: none; border: 0; outline: 0;
+}
+#arama::placeholder { color: currentColor; opacity: .55; }
+#arama::-webkit-search-cancel-button { display: none; }
+#aramaSil {
+  display: none; flex: none; width: 34px; height: 34px; border-radius: 50%; cursor: pointer;
+  font-size: 15px; color: inherit; background: #ffffff1c; border: 0;
+}
+.arama-kutu.dolu #aramaSil { display: grid; place-items: center; }
+#siralama {
+  flex: none; font: inherit; font-size: 15px; padding: 0 10px; border-radius: 14px; cursor: pointer;
+  color: inherit; background: #ffffff14; border: 1px solid #ffffff2a; max-width: 42vw;
+}
+#siralama option { color: #111; }
+.sayac { max-width: 1200px; margin: 0 auto 10px; font-size: 13.5px; opacity: .65; }
+.bos { grid-column: 1 / -1; text-align: center; font-size: 17px; opacity: .9; padding: 30px 10px; }
+.bos button {
+  font: inherit; margin-left: 6px; padding: 6px 12px; border-radius: 999px; cursor: pointer;
+  background: #ffd166; color: #111; border: 0; font-weight: 700;
+}
