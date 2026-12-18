@@ -16,6 +16,11 @@
 
 const OYUNLAR = [
   {
+    repo: 'kumes-soygunu', tarih: '2026-12-18', ad: 'Kümes Soygunu', tur: 'aksiyon', renk: '#0e1a33', emoji: '🥚',
+    aciklama: 'Gece yarısı köyde altın yumurta vurgunu! 4 sansar çiftçinin iki katlı evine pencereden, damdan, tünelden dalıp yumurtaları taş duvarın arkasındaki yuvaya kaçırır. Çiftçi evi tahtalar, kapan ve yağ kurar, tuz tüfeğiyle sersemletip sansarları kafese atar.',
+    etiketler: ['🤖 Bot var', '🌐 Online 2–5', '🎤 Sesli', '🧊 3D'],
+  },
+  {
     repo: 'yasasin-baliklar', tarih: '2026-12-11', ad: 'Yaşasın Balıklar', tur: 'parti', renk: '#0b5a68', emoji: '🐠',
     aciklama: 'İçinde 5 canlı balık olan kocaman akvaryumu arkadaşlarınla elde taşı! Dar dükkân, yokuşlu sokaklar, sallanan vapur, kalabalık çarşı ve asansörü bozuk apartman… Suyu dökme, kedileri kovala, düşürürsen cam kırılır!',
     etiketler: ['🤖 Bot var', '🌐 Online 2–4', '🎤 Sesli', '🤝 Takım', '🧊 3D'],
