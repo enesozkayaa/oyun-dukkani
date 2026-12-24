@@ -44,8 +44,9 @@
     resim.alt = '';
     resim.loading = 'lazy';
     // ikonSurum: oyunun simgesi değişince oyunlar.js'te 1 artır, tarayıcı eskisini göstermesin
-    resim.src = adres + 'ikonlar/ikon-512.png' + (o.ikonSurum ? '?v=' + o.ikonSurum : '');
-    resim.onerror = () => resim.remove();
+    const surum = o.ikonSurum ? '?v=' + o.ikonSurum : '', kare = () => { resim.className = ''; resim.onerror = () => resim.remove(); resim.src = adres + 'ikonlar/ikon-512.png' + surum; };
+    // kapak: kartın üstünü boydan boya dolduran geniş resim; yüklenemezse kare simge gösterilir
+    if (o.kapak) { resim.className = 'genis'; resim.onerror = kare; resim.src = adres + o.kapak + surum; } else kare();
     kapak.append(yedek, resim);
 
     const govde = el('div', 'govde');

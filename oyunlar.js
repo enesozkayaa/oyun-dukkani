@@ -10,6 +10,7 @@
 //   renk     : İkon yüklenemezse kapakta kullanılacak renk
 //   emoji    : İkon yüklenemezse kapakta görünecek emoji
 //   ikonSurum: (isteğe bağlı) oyunun simgesi değişince 1 artır, dükkan yenisini göstersin
+//   kapak    : (isteğe bağlı) oyunun deposundaki geniş kapak resmi (16:10), kartın üstünü boydan boya doldurur
 // İkon otomatik olarak <repo>/ikonlar/ikon-512.png adresinden alınır.
 // Sonra sw.js'teki ONBELLEK numarasını 1 artır, commit + push yap.
 // =============================================================
@@ -51,7 +52,7 @@ const OYUNLAR = [
     etiketler: ['🌐 Sadece online 2–10', '🎤 Takım içi ses', '🙈 Saklambaç', '🧊 3D'],
   },
   {
-    repo: 'zarena-savaslari', tarih: '2026-11-18', ad: 'Zarena Savaşları', tur: 'aksiyon', renk: '#7a2a14', emoji: '🎲',
+    repo: 'zarena-savaslari', tarih: '2026-11-18', ad: 'Zarena Savaşları', tur: 'aksiyon', renk: '#7a2a14', emoji: '🎲', ikonSurum: 2, kapak: 'ikonlar/kapak.jpg',
     aciklama: 'Zar at, en büyük atan ilk seçer: kılıç mı süpürge mi? Eşyalarını kuşan, kıyafeti olmayan donla dövüşür. Arenada son kalan ve en çok yere seren kazanır, alan daralır!',
     etiketler: ['🤖 Bot var', '🌐 Online 2–10', '🎤 Sesli', '🧊 3D'],
   },
