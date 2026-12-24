@@ -42,8 +42,8 @@ const OYUNLAR = [
     etiketler: ['🤖 Bot var', '🌐 Online 2–10', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'yol-gecen-hani', tarih: '2026-11-21', ad: 'Yol Geçen Hanı', tur: 'aksiyon', renk: '#1a3a6a', emoji: '🏎️', ikonSurum: 3,
-    aciklama: 'Pisti birlikte kur, sonra yarış! Her turda bir yol, bir tuzak kap: viraj, spiral, atlama rampası, dalgalı yol… Yolunu pistin ucuna ekle, tuzağını rakiplerine kur, sonra arabanın arkasından yarış!',
+    repo: 'yol-gecen-hani', tarih: '2026-11-21', ad: 'Yol Geçen Hanı', tur: 'aksiyon', renk: '#1a3a6a', emoji: '🏎️', ikonSurum: 4, kapak: 'ikonlar/kapak.jpg',
+    aciklama: 'Pisti birlikte kur, sonra yarış! Her turda bir yol, bir tuzak kap; yolunu pistin ucuna ekle, tuzağını rakiplerine kur. Gerçekçi 3D arabalar çarptıkça ezilir, yıkım güllesi fırlatır, yağmurda yol kayar. Turun en büyük kazasını ağır çekimde izle!',
     etiketler: ['🤖 Bot var', '🌐 Online 2–6', '🎤 Sesli', '🧊 3D'],
   },
   {
