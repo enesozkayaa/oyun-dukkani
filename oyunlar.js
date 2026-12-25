@@ -68,7 +68,7 @@ const OYUNLAR = [
     etiketler: ['🌐 Online 2–8 · 🧙 tek başına', '🎤 Takım sesi', '🔁 Zaman döngüsü', '🧊 3D'],
   },
   {
-    repo: 'sahte-haydut', tarih: '2026-11-13', ad: 'Sahte Haydut', tur: 'parti', renk: '#3b2414', emoji: '🤠',
+    repo: 'sahte-haydut', tarih: '2026-11-13', ad: 'Sahte Haydut', tur: 'parti', renk: '#3b2414', emoji: '🤠', ikonSurum: 2, kapak: 'ikonlar/kapak.jpg',
     aciklama: 'Vahşi Batı kasabasında kalabalığa karış. Haydutlar kasabalı gibi gezip gizlice soygun yapar, şerifler gerçek oyuncuları bulup vurur.',
     etiketler: ['🌐 Sadece online 2–10', '🎤 Sesli + 📻 telsiz', '🕵️ Gizli rol', '🧊 3D'],
   },
