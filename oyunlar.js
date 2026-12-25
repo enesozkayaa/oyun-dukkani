@@ -133,7 +133,7 @@ const OYUNLAR = [
     etiketler: ['🌐 Online 2–6', '📱 Tek telefonda', '🕵️ Gizli rol', '🧊 3D'],
   },
   {
-    repo: 'lanetli-vazolar', tarih: '2026-11-01', ad: 'Lanetli Vazolar', tur: 'strateji', renk: '#050307', emoji: '🏺', ikonSurum: 3, kapak: 'ikonlar/kapak.jpg',
+    repo: 'lanetli-vazolar', tarih: '2026-11-01', ad: 'Lanetli Vazolar', tur: 'strateji', renk: '#050307', emoji: '🏺', ikonSurum: 4, kapak: 'ikonlar/kapak.jpg',
     aciklama: '30 vazo, gizli yılanlar, tek çekiç. Yılanlarını sakla, rakibinin vazolarını kır. Gerçek gibi bir mahzende ani korkulara hazır ol!',
     etiketler: ['🌐 Online 2–4', '📱 Tek telefonda', '🧊 3D'],
   },
