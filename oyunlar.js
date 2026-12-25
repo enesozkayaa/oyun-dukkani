@@ -27,7 +27,7 @@ const OYUNLAR = [
     etiketler: ['🤖 Bot var', '🌐 Online 2–4', '🎤 Sesli', '🤝 Takım', '🧊 3D'],
   },
   {
-    repo: 'alin-yazisi', tarih: '2026-12-07', ad: 'Alın Yazısı', tur: 'aksiyon', renk: '#1f4a38', emoji: '🏷️',
+    repo: 'alin-yazisi', tarih: '2026-12-07', ad: 'Alın Yazısı', tur: 'aksiyon', renk: '#1f4a38', emoji: '🏷️', ikonSurum: 2, kapak: 'ikonlar/kapak.jpg',
     aciklama: 'Okulda herkesin alnında 4 haneli bir numara var. Rakibinin numarasını gör, ezberle, yaz… ve elensin! 3 yanlışta sen gidersin. Duvara yapışıp saklanmak yok; sis, flaş, tuzak, dürbün ve fotoğraf makinesiyle kurnazlık yap.',
     etiketler: ['🤖 Bot var', '🌐 Online 2–10', '🎤 Sesli', '🧊 3D'],
   },
