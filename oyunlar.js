@@ -47,8 +47,8 @@ const OYUNLAR = [
     etiketler: ['🤖 Bot var', '🌐 Online 2–6', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'saklan-kac', tarih: '2026-11-18', ad: 'SaklanKaç', tur: 'parti', renk: '#3a1a4a', emoji: '🧹',
-    aciklama: 'Cadılı saklambaç! Bodrumlu, iki katlı, bahçeli büyücü evinde cadılar süpürgeyle uçar, tablodan avizeye her şeyin kılığına girip saklanır. Aşçılar büyülü domates ve gözcü iksiriyle arar, vurulan eşyalar fırlar. Sahte kopyalara dikkat!',
+    repo: 'saklan-kac', tarih: '2026-11-18', ad: 'SaklanKaç', tur: 'parti', renk: '#3a1a4a', emoji: '🧹', ikonSurum: 2, kapak: 'ikonlar/kapak.jpg',
+    aciklama: 'Cadılı saklambaç, artık gerçek gibi! Büyücünün konağında cadılar süpürgeyle uçar, kavanozdan piyanoya her eşyanın kılığına girer. Aşçılar uçan halıdan domates fırlatır, cadı koklayan kedi salar. Vurulan eşya devrilir, cam kırılır; her turda saat ve hava değişir.',
     etiketler: ['🌐 Sadece online 2–10', '🎤 Takım içi ses', '🙈 Saklambaç', '🧊 3D'],
   },
   {
