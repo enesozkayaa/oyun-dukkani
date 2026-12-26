@@ -17,8 +17,8 @@
 
 const OYUNLAR = [
   {
-    repo: 'kumes-soygunu', tarih: '2026-12-18', ad: 'Kümes Soygunu', tur: 'aksiyon', renk: '#0e1a33', emoji: '🥚',
-    aciklama: 'Gece yarısı köyde altın yumurta vurgunu! 4 sansar çiftçinin iki katlı evine pencereden, damdan, tünelden dalıp yumurtaları taş duvarın arkasındaki yuvaya kaçırır. Çiftçi evi tahtalar, kapan ve yağ kurar, tuz tüfeğiyle sersemletip sansarları kafese atar.',
+    repo: 'kumes-soygunu', tarih: '2026-12-18', ad: 'Kümes Soygunu', tur: 'aksiyon', renk: '#0e1a33', emoji: '🥚', ikonSurum: 2, kapak: 'ikonlar/kapak.jpg',
+    aciklama: 'Köyde altın yumurta vurgunu! 4 sansar çiftçinin iki katlı evine pencereden, damdan, tünelden dalar, yumurtaları taş duvarın arkasındaki yuvaya kaçırır. Çiftçi evi tahtalar, tuzak kurar, tuz tüfeğiyle vurduğunu kafese atar. Görünmez sansar Gölge’ye ve bekçi köpeği Karabaş’a dikkat!',
     etiketler: ['🤖 Bot var', '🌐 Online 2–5', '🎤 Sesli', '🧊 3D'],
   },
   {
