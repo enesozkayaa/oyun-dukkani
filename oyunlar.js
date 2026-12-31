@@ -103,8 +103,8 @@ const OYUNLAR = [
     etiketler: ['🤖 Bot var', '🌐 Online 2–4', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'papaz-kimde', tarih: '2026-11-07', ad: 'Papaz Kimde', tur: 'kart', renk: '#2a170c', emoji: '🃏',
-    aciklama: 'Klasik papaz kaçırma. Yanındakinden kart çek, çiftleri at. Papaz elinde kalan ceza puanı alır.',
+    repo: 'papaz-kimde', tarih: '2026-11-07', ad: 'Papaz Kimde', tur: 'kart', renk: '#2a170c', emoji: '🃏', ikonSurum: 2, kapak: 'ikonlar/kapak.jpg',
+    aciklama: 'Klasik papaz kaçırma, ama papaz kartın üstünde yaşıyor! Yanındakinin yüzüne bakıp uzattığı kartlardan birini çek, çiftleri at. Papazla kalanın yüzüne is damgası vurulur.',
     etiketler: ['🤖 Bot var', '🌐 Online 2–4', '🎤 Sesli', '🧊 3D'],
   },
   {
