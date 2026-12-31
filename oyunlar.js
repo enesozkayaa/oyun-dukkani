@@ -88,8 +88,8 @@ const OYUNLAR = [
     etiketler: ['🤖 Bot var', '🌐 Online', '🎮 10 mini oyun', '🧊 3D'],
   },
   {
-    repo: 'yalancinin-mumu', tarih: '2026-11-05', ad: 'Yalancının Mumu', tur: 'kart', renk: '#2a170c', emoji: '🕯️',
-    aciklama: 'Kovboy salonunda blöf kartları. Kartını kapalı at, yalan söyleyeni yakala. Yakalanan tabancayla şansını dener.',
+    repo: 'yalancinin-mumu', tarih: '2026-11-05', ad: 'Yalancının Mumu', tur: 'kart', renk: '#2a170c', emoji: '🕯️', ikonSurum: 2, kapak: 'ikonlar/kapak.jpg',
+    aciklama: 'Kovboy salonunda gerçek gibi hayvanlarla blöf. Kartını kapalı at, yalan söyleyeni yakala. Yakalanan altıpatlarla şansını dener; mumu en son yanan kazanır.',
     etiketler: ['🤖 Bot var', '🌐 Online 2–4', '🎤 Sesli', '🧊 3D'],
   },
   {
