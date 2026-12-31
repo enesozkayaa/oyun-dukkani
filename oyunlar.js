@@ -73,8 +73,8 @@ const OYUNLAR = [
     etiketler: ['🌐 Sadece online 2–10', '🎤 Sesli + 📻 telsiz', '🕵️ Gizli rol', '🧊 3D'],
   },
   {
-    repo: 'kule-savaslari', tarih: '2026-11-12', ad: 'Kule Savaşları', tur: 'aksiyon', renk: '#1b2a44', emoji: '🏗️',
-    aciklama: 'Fizikli kule dikme yarışı. Parçaları vinçle indir, kuleni devirmeden yükselt, rakiplerine buz ve rüzgâr gönder.',
+    repo: 'kule-savaslari', tarih: '2026-11-12', ad: 'Kule Savaşları', tur: 'aksiyon', renk: '#1b2a44', emoji: '🏗️', ikonSurum: 2, kapak: 'ikonlar/kapak.jpg',
+    aciklama: 'Boğaz manzarasında fizikli kule yarışı. Taşları vinçle indir, kuleni devirmeden yükselt; gülleyle rakibinin kulesini yık.',
     etiketler: ['🤖 Bot var', '🌐 Online 2–4', '🎤 Sesli', '🧊 3D'],
   },
   {
