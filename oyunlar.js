@@ -93,8 +93,8 @@ const OYUNLAR = [
     etiketler: ['🤖 Bot var', '🌐 Online 2–4', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'yalanci-zar', tarih: '2026-11-07', ad: 'Yalancı Zar', tur: 'kart', renk: '#2a170c', emoji: '🎲',
-    aciklama: 'Kupanın altındaki zarlarla blöf. "En az X tane Y" de, ya artır ya "Yalancı!" diye bağır. Kaybeden zehirli kadehten içer.',
+    repo: 'yalanci-zar', tarih: '2026-11-07', ad: 'Yalancı Zar', tur: 'kart', renk: '#2a170c', emoji: '🎲', ikonSurum: 2, kapak: 'ikonlar/kapak.jpg',
+    aciklama: 'Gerçek gibi hayvanlar deri bardakta zar sallıyor. "En az X tane Y" de, ya artır ya "Yalancı!" diye bağır. Kaybeden parlayan zehir kadehini içer; ikincide mumu söner.',
     etiketler: ['🤖 Bot var', '🌐 Online 2–4', '🎤 Sesli', '🧊 3D'],
   },
   {
