@@ -63,8 +63,8 @@ const OYUNLAR = [
   },
 
   {
-    repo: 'hayalet-dongusu', tarih: '2026-11-14', ad: 'Hayalet Döngüsü', tur: 'aksiyon', renk: '#2a2440', emoji: '👻',
-    aciklama: 'Cüceler kale kuşatıyor. Her tur zaman geri sarılır, geçmiş hâlin hayalet olup sana yardım eder. Köprüyü indir, kapıyı aç, bayrağı kap; hayaletlerin yolunu kesersen paradoks!',
+    repo: 'hayalet-dongusu', tarih: '2026-11-14', ad: 'Hayalet Döngüsü', tur: 'aksiyon', renk: '#2a2440', emoji: '👻', ikonSurum: 2, kapak: 'ikonlar/kapak.jpg',
+    aciklama: 'Zincir zırhlı cüceler taş kaleleri kuşatıyor. Her tur bir gün sürer; gün batınca zaman gerçekten geri sarılır ve geçmiş hâlin hayalet olup sana yardım eder. Köprüyü indir, kapıyı aç, bayrağı kap; hayaletlerin yolunu kesersen paradoks!',
     etiketler: ['🌐 Online 2–8 · 🧙 tek başına', '🎤 Takım sesi', '🔁 Zaman döngüsü', '🧊 3D'],
   },
   {
