@@ -98,8 +98,8 @@ const OYUNLAR = [
     etiketler: ['🤖 Bot var', '🌐 Online 2–4', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'olumlu-yatzy', tarih: '2026-11-07', ad: 'Ölümlü Yatzy', tur: 'kart', renk: '#2a170c', emoji: '🎲',
-    aciklama: 'Salonda herkes aynı anda zar atar, Yatzy kâğıdını doldurur. En yüksek puanı alan tabancayı kime doğrultacağını seçer.',
+    repo: 'olumlu-yatzy', tarih: '2026-11-07', ad: 'Ölümlü Yatzy', tur: 'kart', renk: '#2a170c', emoji: '🎲', ikonSurum: 2, kapak: 'ikonlar/kapak.jpg',
+    aciklama: 'Deri bardağı salla, zarları masaya savur, puanını kâğıdına yaz. Beşi aynı gelirse zarlar altına döner! En yüksek puanı alan, tabancayı kime doğrultacağını seçer.',
     etiketler: ['🤖 Bot var', '🌐 Online 2–4', '🎤 Sesli', '🧊 3D'],
   },
   {
