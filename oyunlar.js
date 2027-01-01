@@ -128,8 +128,8 @@ const OYUNLAR = [
     etiketler: ['🌐 Sadece online 2–8', '🎙️ Mikrofonla', '🧊 3D'],
   },
   {
-    repo: 'hain-tayfa', tarih: '2026-11-01', ad: 'Hain Tayfa', tur: 'strateji', renk: '#0b2a3a', emoji: '🏴‍☠️',
-    aciklama: 'Korsanlar hazineye yol kazar, ama aralarında gizli hainler var. Yolu tamamla ya da gizlice boz.',
+    repo: 'hain-tayfa', tarih: '2026-11-01', ad: 'Hain Tayfa', tur: 'strateji', renk: '#1c0f07', emoji: '🏴‍☠️', ikonSurum: 2, kapak: 'ikonlar/kapak.jpg',
+    aciklama: 'Fırtınalı bir gece, kaptan kamarası. Haritada hazineye yol açın, ama aranızda gizli hain var: yolu tamamla ya da çaktırmadan boz.',
     etiketler: ['🌐 Online 2–6', '📱 Tek telefonda', '🕵️ Gizli rol', '🧊 3D'],
   },
   {
