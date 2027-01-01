@@ -37,8 +37,8 @@ const OYUNLAR = [
     etiketler: ['🌐 Sadece online 3–6', '🎤 Sesli', '🕵️ Kim vurdu?', '🧊 3D'],
   },
   {
-    repo: 'firarun', tarih: '2026-11-22', ad: 'FiraRun', tur: 'aksiyon', renk: '#3a2210', emoji: '🏃',
-    aciklama: 'Firavun’un tuzaklarından firar et! Koşucular piramidin koridorunu koşup zıplayarak geçer; Firavun yukarıdaki galeriden düğmelere basar: dikenler, çöken zemin, yuvarlanan kaya, yükselen lav, Ra’nın ışını… Sona varan, Firavun’la asa düellosuna girer!',
+    repo: 'firarun', tarih: '2026-11-22', ad: 'FiraRun', tur: 'aksiyon', renk: '#3a2210', emoji: '🏃', ikonSurum: 2, kapak: 'ikonlar/kapak.jpg',
+    aciklama: 'Firavun’un piramidinden firar et! Geri dönen iki koridorda 20 tuzak: yuvarlanan kaya, yükselen lav, testereler, skarabe sürüsü, Nil’in timsahları, mumyalar… Firavun ortadaki camlı galeriden düğmelere basar. Işığa ulaşan zirveye çıkar ve gün doğarken Firavun’la düello eder!',
     etiketler: ['🤖 Bot var', '🌐 Online 2–10', '🎤 Sesli', '🧊 3D'],
   },
   {
