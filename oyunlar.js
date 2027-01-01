@@ -123,9 +123,9 @@ const OYUNLAR = [
     etiketler: ['🌐 Sadece online 3–8', '🎤 Sesli'],
   },
   {
-    repo: 'ters-ses', tarih: '2026-11-01', ad: 'Ters Ses', tur: 'parti', renk: '#1a1033', emoji: '🔄',
-    aciklama: 'Ünlünün adı tersten çalınır. Duyduğunu taklit et, kendi sesini tersten dinle ve kim olduğunu tahmin et.',
-    etiketler: ['🌐 Sadece online 2–8', '🎙️ Mikrofonla'],
+    repo: 'ters-ses', tarih: '2026-11-01', ad: 'Ters Ses', tur: 'parti', renk: '#2a140c', emoji: '🔄', ikonSurum: 2, kapak: 'ikonlar/kapak.jpg',
+    aciklama: 'Gece yarısı, yağmurlu bir ses stüdyosu. Ünlünün adı tersten çalınır: duyduğunu taklit et, kendi sesini tersten dinle, kim olduğunu bil.',
+    etiketler: ['🌐 Sadece online 2–8', '🎙️ Mikrofonla', '🧊 3D'],
   },
   {
     repo: 'hain-tayfa', tarih: '2026-11-01', ad: 'Hain Tayfa', tur: 'strateji', renk: '#0b2a3a', emoji: '🏴‍☠️',
