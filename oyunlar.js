@@ -32,8 +32,8 @@ const OYUNLAR = [
     etiketler: ['🤖 Bot var', '🌐 Online 2–10', '🎤 Sesli', '🧊 3D'],
   },
   {
-    repo: 'saplak', tarih: '2026-11-27', ad: 'Şaplak', tur: 'parti', renk: '#a8241a', emoji: '🖐️',
-    aciklama: 'Ofiste bilgisayarında çalış, para kazan… fırsat bulunca kalk, iş arkadaşının arkasına sessizce yaklaş ve ŞAAAP! Ama patron arkasını dönüp bakmasın! Şaplağı yiyen kimin vurduğunu tahmin eder.',
+    repo: 'saplak', tarih: '2026-11-27', ad: 'Şaplak', tur: 'parti', renk: '#a8241a', emoji: '🖐️', ikonSurum: 2, kapak: 'ikonlar/kapak.jpg',
+    aciklama: 'Ofiste bilgisayarında çalış, para kazan… fırsat bulunca kalk, iş arkadaşının arkasına sessizce yaklaş ve ŞAAAP! Ama patron arkasını dönüp bakmasın! Şaplağı yiyen, anı ağır çekimde izleyip kimin vurduğunu tahmin eder. Gerçekçi ofis, gerçekçi iş arkadaşları!',
     etiketler: ['🌐 Sadece online 3–6', '🎤 Sesli', '🕵️ Kim vurdu?', '🧊 3D'],
   },
   {
